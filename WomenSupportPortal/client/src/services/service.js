@@ -1,7 +1,7 @@
 
 import axios from "axios";
 
-const API_URL = "https://women-support-portal-main.onrender.com/";
+const API_URL = "https://women-support-portal-main.onrender.com";
 
 // Check Server Status
 export const checkStatus = async () => {
