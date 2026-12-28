@@ -26,7 +26,7 @@ function Login({ onLogin }) {
         e.preventDefault();
 
         try {
-            const result = await onLogin(admin);
+             await onLogin(admin);
 
             alert("Login successful!");
 
