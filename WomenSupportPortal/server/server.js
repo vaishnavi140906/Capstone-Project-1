@@ -24,7 +24,10 @@ mongoose.connect(process.env.MONGO_URI)
 
 //3. Enable cors at the server side
 const corsOption = {
-    origin: "http://localhost:3000",
+    origin: [
+        "http://localhost:3000",
+        "https://womensupportportal.netlify.app"
+    ],
     methods: ["GET", "POST", "PUT", "DELETE" , "PATCH"],
 };
 
